@@ -10,7 +10,7 @@ jobs:
       matrix:
         crystal:
           - '1.21.1'
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     continue-on-error: false
     steps:
       - name: Update APT cache
@@ -45,7 +45,7 @@ jobs:
           - '1.21.1'
         experimental:
           - false
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     continue-on-error: ${{ matrix.experimental }}
     steps:
       - name: Update APT cache
@@ -138,7 +138,7 @@ jobs:
         run: crystal spec --error-on-warnings spec/app
   deploy:
     needs: specs
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     continue-on-error: false
     steps:
       - name: Update APT cache
