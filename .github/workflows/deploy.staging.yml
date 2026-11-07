@@ -184,7 +184,7 @@ jobs:
           build-args: |
             ALPINE_VERSION=3.24
             CRYSTAL_VERSION=1.22.2
-            NODE_VERSION=24.14.1
+            NODE_VERSION=24.22.1
           cache-from: type=gha
           cache-to: type=gha,mode=max
           context: .
