@@ -173,7 +173,7 @@ jobs:
         uses: docker/build-push-action@v7
         with:
           build-args: |
-            ALPINE_VERSION=3.22
+            ALPINE_VERSION=3.24
             COMPILE_FLAGS=--release
             CRYSTAL_VERSION=1.22.2
             NODE_VERSION=24.14.1
