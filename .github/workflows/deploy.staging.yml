@@ -32,6 +32,8 @@ jobs:
       #     ssh-private-key: |
       #       $\{{ secrets.SOME_SSH_PRIVATE_KEY }}
       #       $\{{ secrets.ANOTHER_SSH_PRIVATE_KEY }}
+      # - name: Route GitHub HTTPS through SSH
+      #   run: git config --global url."git@github.com:".insteadOf "https://github.com/"
       - name: Install Crystal
         uses: crystal-lang/install-crystal@v1
         with:
@@ -67,6 +69,8 @@ jobs:
       #     ssh-private-key: |
       #       $\{{ secrets.SOME_SSH_PRIVATE_KEY }}
       #       $\{{ secrets.ANOTHER_SSH_PRIVATE_KEY }}
+      # - name: Route GitHub HTTPS through SSH
+      #   run: git config --global url."git@github.com:".insteadOf "https://github.com/"
       - name: Install Crystal
         uses: crystal-lang/install-crystal@v1
         with:
@@ -160,6 +164,8 @@ jobs:
       #     ssh-private-key: |
       #       $\{{ secrets.SOME_SSH_PRIVATE_KEY }}
       #       $\{{ secrets.ANOTHER_SSH_PRIVATE_KEY }}
+      # - name: Route GitHub HTTPS through SSH
+      #   run: git config --global url."git@github.com:".insteadOf "https://github.com/"
       - name: Collect Git and SSH config files
         run: |
           mkdir root-config

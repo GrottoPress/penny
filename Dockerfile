@@ -19,8 +19,7 @@ COPY --chown=node:node . .
 # COPY ./root-config /root/
 # RUN sed 's|/home/runner|/root|g' -i.bak /root/.ssh/config
 
-RUN npm install --global corepack@latest
-RUN corepack enable
+RUN npm install --global pnpm@12.18.0 --allow-scripts=pnpm
 
 RUN --mount=type=ssh,id=ssh-key pnpm install --frozen-lockfile && pnpm run prod
 # RUN --mount=type=ssh,id=ssh-key pnpm install --prod
