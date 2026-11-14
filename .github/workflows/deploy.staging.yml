@@ -18,7 +18,7 @@ jobs:
       fail-fast: false
       matrix:
         crystal:
-          - '1.22.2'
+          - '1.22.3'
     runs-on: ubuntu-24.04
     continue-on-error: false
     steps:
@@ -53,7 +53,7 @@ jobs:
         #   - v22.2.0
         #   - latest
         crystal:
-          - '1.22.2'
+          - '1.22.3'
         experimental:
           - false
     runs-on: ubuntu-24.04
@@ -189,7 +189,7 @@ jobs:
         with:
           build-args: |
             ALPINE_VERSION=3.24
-            CRYSTAL_VERSION=1.22.2
+            CRYSTAL_VERSION=1.22.3
             NODE_VERSION=26.13.1
           cache-from: type=gha
           cache-to: type=gha,mode=max
