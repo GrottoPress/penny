@@ -11,7 +11,7 @@
   },
   "dependencies": {
     "@rails/ujs": "^7.1.600",
-    "modern-normalize": "^2.0.0"
+    "modern-normalize": "^3.0.1"
   },
   "devDependencies": {
     "@babel/compat-data": "^8.1.2",
