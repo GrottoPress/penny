@@ -11,7 +11,7 @@ module Mixins::QueryFilterHelpers
 
     # ?order_by:created_at=desc&order_by:first_name=asc
     private def filter_order_by(query, params)
-      params.nested?(:order_by).each do |column, order|
+      params.nested?(:order_by).first(5).each do |column, order|
         clean_column = PG::EscapeHelper.escape_identifier(column)
         query = query.order_by(clean_column, order, :nulls_first)
       end
