@@ -78,7 +78,7 @@ shards:
 
   lucille:
     git: https://github.com/grottopress/lucille.git
-    version: 1.6.0
+    version: 1.7.2
 
   lucky:
     git: https://github.com/luckyframework/lucky.git
@@ -150,7 +150,7 @@ shards:
 
   splay_tree_map:
     git: https://github.com/wyhaines/splay_tree_map.cr.git
-    version: 0.4.0
+    version: 1.0.0
 
   unslash:
     git: https://github.com/grottopress/unslash.git
