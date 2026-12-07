@@ -1,3 +1,4 @@
+assets: pnpm run watch
+envfile: while sleep 1; do [ .env.yml -nt config/env.cr ] && touch config/env.cr; done
 system_check: crystal script/system_check.cr
 web: lucky watch --reload-browser
-assets: pnpm run watch
