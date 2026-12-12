@@ -9,9 +9,9 @@ class AppServer < Lucky::BaseAppServer
       # Lucky::RemoteIpHandler.new,
       log_handler,
       Lucky::ErrorHandler.new(action: Errors::Show),
+      Lucky::MaximumRequestSizeHandler.new,
       Defense::Handler.new,
       CorsHandler.new,
-      Lucky::MaximumRequestSizeHandler.new,
       Unslash::Handler.new(308, safe: false),
       Lucky::RouteHandler.new,
       Lucky::StaticCompressionHandler.new(
