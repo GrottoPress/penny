@@ -1,3 +1,7 @@
+{% unless GC.has_constant?(:Immix) %}
+  {% raise "Gangue GC is not active; build from the app's root directory." %}
+{% end %}
+
 require "envy"
 require "lucky_env"
 require "lucky"

@@ -12,6 +12,10 @@ require "./helpers/*"
 #   * Note: Booting additional processes for things like mail, background jobs, etc...
 #     should go in your Procfile.dev.
 
+{% unless GC.has_constant?(:Immix) %}
+  print_error "Gangue GC is not active; build from the app's root directory."
+{% end %}
+
 if command_not_found "createdb"
   print_error "Please install the postgres CLI tools, then try again."
 end

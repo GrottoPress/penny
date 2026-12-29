@@ -28,6 +28,9 @@ dependencies:
   fella:
     github: GrottoPress/fella
     version: ~> 0.3.0
+  gc:
+    gitlab: quasicrystal/gc
+    version: ~> 0.1.1
   halo:
     github:  GrottoPress/halo
     version: ~> 0.3.0

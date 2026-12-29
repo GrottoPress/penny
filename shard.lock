@@ -60,6 +60,10 @@ shards:
     git: https://github.com/grottopress/fella.git
     version: 0.3.0
 
+  gc:
+    git: https://gitlab.com/quasicrystal/gc.git
+    version: 0.1.1
+
   habitat:
     git: https://github.com/luckyframework/habitat.git
     version: 0.4.9

@@ -26,7 +26,6 @@ RUN --mount=type=ssh,id=ssh-key pnpm install --frozen-lockfile && pnpm run prod
 
 FROM crystallang/crystal:${CRYSTAL_VERSION}-alpine AS crystal
 
-ENV GC_DONT_GC=1
 ARG COMPILE_FLAGS=
 
 RUN ["apk", "add", "--no-cache", "curl", "git", "jq", "mold", "openssh-client"]
